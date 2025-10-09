@@ -3,11 +3,9 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ak_shay_17_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/akshay-kumar-b-643082290) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Ak_shay_17_) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Akshay1726n) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:personalakshay17@gmail.com) 
 
 # STATS
-<div align="center">
 ![](https://github-readme-stats.vercel.app/api?username=Ak-shay-n&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Ak-shay-n&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ak-shay-n&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-</div>
 
 # TROPHIES
 ![](https://github-profile-trophy.vercel.app/?username=Ak-shay-n&theme=swift&no-frame=true&no-bg=true&margin-w=4)
